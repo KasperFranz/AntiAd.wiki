@@ -1,5 +1,5 @@
 
-=== Config Explaination: ===
+#Config Explaination: 
 
 <<code>>
 //Standard Languge you wat to use (see http://dev.bukkit.org/server-mods/antiad/ for valid values here)
