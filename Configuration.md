@@ -45,6 +45,9 @@
     AdWarnAdmins: true
     //Number of times a player can spam/advertise before a action is taken we recommend it is set on 3.)
     warnings: 3
+    //Should we Log what is being advertised / message there has been advertised
+    log: true
+
 
 === Command-Ad and Command-Spam explanation: ===
 This new method allows you to have fully configuarable actions for both Advertising and Spamming
